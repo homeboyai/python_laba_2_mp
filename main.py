@@ -81,5 +81,7 @@ for i in words:
 print("Кол-во слов: ", count)
 """
 
-# 6
+# test git
+test = "test"
+print(test)
 
