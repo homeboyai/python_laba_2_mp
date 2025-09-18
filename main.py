@@ -85,3 +85,6 @@ print("Кол-во слов: ", count)
 test = "test"
 print(test)
 
+# igor privet
+
+
